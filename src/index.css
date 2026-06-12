@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --font-mewah: "Playfair Display", serif;
+  --font-biasa: "Inter", sans-serif;
+}
+
+* {
+  font-family: var(--font-biasa);
+}
